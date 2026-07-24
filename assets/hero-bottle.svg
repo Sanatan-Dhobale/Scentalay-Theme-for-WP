@@ -1,0 +1,71 @@
+<svg viewBox="0 0 520 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scentalay signature bottle illustration">
+  <defs>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a4a3f"/>
+      <stop offset="45%" stop-color="#5c7a63"/>
+      <stop offset="100%" stop-color="#223026"/>
+    </linearGradient>
+    <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c98a44"/>
+      <stop offset="100%" stop-color="#8f5a26"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2622"/>
+      <stop offset="100%" stop-color="#0f0d0b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#e3a86b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e3a86b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="260" cy="330" rx="230" ry="230" fill="url(#glow)"/>
+
+  <!-- cap -->
+  <rect x="205" y="60" width="110" height="90" rx="10" fill="url(#capGrad)"/>
+  <rect x="215" y="50" width="90" height="24" rx="6" fill="#141210"/>
+
+  <!-- neck -->
+  <rect x="235" y="150" width="50" height="46" fill="url(#glassGrad)"/>
+
+  <!-- bottle body -->
+  <path d="M170 196
+           h180
+           q26 0 26 30
+           v300
+           q0 66 -46 66
+           h-140
+           q-46 0 -46 -66
+           v-300
+           q0 -30 26 -30
+           z"
+        fill="url(#glassGrad)" stroke="#1b241d" stroke-width="2"/>
+
+  <!-- liquid fill -->
+  <path d="M180 330
+           h160
+           v190
+           q0 62 -42 62
+           h-76
+           q-42 0 -42 -62
+           v-190
+           z"
+        fill="url(#liquidGrad)" opacity="0.85"/>
+
+  <!-- label -->
+  <rect x="195" y="330" width="130" height="118" rx="4" fill="#f4ecdd" opacity="0.92"/>
+  <text x="260" y="378" font-family="Cormorant Garamond, serif" font-size="20" fill="#3a2f22" text-anchor="middle" letter-spacing="2">SCENTALAY</text>
+  <line x1="220" y1="392" x2="300" y2="392" stroke="#c98a44" stroke-width="1.5"/>
+  <text x="260" y="418" font-family="Cormorant Garamond, serif" font-size="15" fill="#6b5a41" text-anchor="middle" letter-spacing="4">VANYA</text>
+
+  <!-- highlight -->
+  <path d="M186 210 q-14 0 -14 20 v270 q0 30 14 30" fill="none" stroke="#e7d9bd" stroke-width="4" opacity="0.35" stroke-linecap="round"/>
+
+  <!-- petals -->
+  <g opacity="0.8">
+    <ellipse cx="90" cy="120" rx="16" ry="9" fill="#d98b4a" transform="rotate(30 90 120)"/>
+    <ellipse cx="430" cy="500" rx="18" ry="10" fill="#d98b4a" transform="rotate(-20 430 500)"/>
+    <ellipse cx="440" cy="140" rx="12" ry="7" fill="#c98a44" transform="rotate(60 440 140)"/>
+    <ellipse cx="70" cy="480" rx="14" ry="8" fill="#c98a44" transform="rotate(-45 70 480)"/>
+  </g>
+</svg>
